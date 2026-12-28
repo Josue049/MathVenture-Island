@@ -5342,7 +5342,7 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "2_5W", "O3");
 }
-{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "2_6W", "O4");
+{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "2_6W", "O3");
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "2_7W", "O1");
 }
@@ -5468,7 +5468,7 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_2_Opcion1", "3/4");
 }
-{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_2_Opcion2", "2/4");
+{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_2_Opcion2", "2/3");
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_2_Opcion3", "1/2");
 }
@@ -5478,7 +5478,7 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_3_Opcion2", "2/3");
 }
-{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_3_Opcion3", "3/3");
+{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_3_Opcion3", "1/3");
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_3_Opcion4", "4/3");
 }
@@ -5500,7 +5500,7 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_6_Opcion1", "5/12");
 }
-{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_6_Opcion2", "6/12");
+{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_6_Opcion2", "5/7");
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "3_6_Opcion3", "3/7");
 }
@@ -5890,9 +5890,9 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "7_3W", "O1");
 }
-{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "7_4W", "O2");
+{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "7_4W", "O3");
 }
-{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "7_5W", "O3");
+{gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "7_5W", "O1");
 }
 {gdjs.evtTools.storage.writeStringInJSONFile("Datos_MathVenture", "7_6W", "O4");
 }
