@@ -136,6 +136,15 @@
         //Bind keyboards/mouse/touch events
         game.getRenderer().bindStandardEvents(game.getInputManager(), window, document);
 
+        // Tocar o hacer clic en el menú equivale a pulsar espacio (para móviles y para la versión incrustada)
+        window.addEventListener('pointerdown', function() {
+            var scene = game.getSceneStack().getCurrentScene();
+            if (!scene || scene.getName() !== 'Menu') return;
+            var input = game.getInputManager();
+            input.onKeyPressed(32);
+            setTimeout(function() { input.onKeyReleased(32); }, 150);
+        });
+
         //Load all assets and start the game
         game.loadAllAssets(function() {
             game.startGameLoop();

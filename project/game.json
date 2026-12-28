@@ -1,0 +1,2655 @@
+{
+  "firstLayout": "",
+  "gdVersion": {
+    "build": 221,
+    "major": 5,
+    "minor": 5,
+    "revision": 0
+  },
+  "properties": {
+    "adaptGameResolutionAtRuntime": false,
+    "antialiasingMode": "MSAA",
+    "antialisingEnabledOnMobile": false,
+    "folderProject": true,
+    "orientation": "landscape",
+    "packageName": "com.example.Mathventure",
+    "pixelsRounding": true,
+    "projectUuid": "2dbd2888-80d2-4e1d-84cd-2196b2f0fd1f",
+    "scaleMode": "nearest",
+    "sizeOnStartupMode": "scaleOuter",
+    "templateSlug": "",
+    "useExternalSourceFiles": false,
+    "version": "1.0.0",
+    "name": "MathVenture Island CODE COMPLETE",
+    "description": "Embark on an exciting math journey where you face unique creatures in battles of knowledge. Each \"math monster\" represents a specific topic, from addition and subtraction to math logic, challenging you with visual and numerical questions. Answer correctly to learn all the creatures, can you defeat them and save the island? With random questions in each game +90 questions stored, the fun and learning never ends with different games every time!",
+    "author": "Josué Gutiérrez",
+    "windowWidth": 1280,
+    "windowHeight": 720,
+    "latestCompilationDirectory": "",
+    "maxFPS": 60,
+    "minFPS": 20,
+    "verticalSync": false,
+    "platformSpecificAssets": {
+      "android-icon-144": "",
+      "android-icon-192": "",
+      "android-icon-36": "",
+      "android-icon-48": "",
+      "android-icon-72": "",
+      "android-icon-96": "",
+      "android-windowSplashScreenAnimatedIcon": "",
+      "desktop-icon-512": "IconoGENIAL.png",
+      "ios-icon-100": "",
+      "ios-icon-1024": "",
+      "ios-icon-114": "",
+      "ios-icon-120": "",
+      "ios-icon-144": "",
+      "ios-icon-152": "",
+      "ios-icon-167": "",
+      "ios-icon-180": "",
+      "ios-icon-20": "",
+      "ios-icon-29": "",
+      "ios-icon-40": "",
+      "ios-icon-50": "",
+      "ios-icon-57": "",
+      "ios-icon-58": "",
+      "ios-icon-60": "",
+      "ios-icon-72": "",
+      "ios-icon-76": "",
+      "ios-icon-80": "",
+      "ios-icon-87": ""
+    },
+    "loadingScreen": {
+      "backgroundColor": 0,
+      "backgroundFadeInDuration": 0.2,
+      "backgroundImageResourceName": "",
+      "gdevelopLogoStyle": "light",
+      "logoAndProgressFadeInDuration": 0.2,
+      "logoAndProgressLogoFadeInDelay": 0,
+      "minDuration": 1.5,
+      "progressBarColor": 16777215,
+      "progressBarHeight": 20,
+      "progressBarMaxWidth": 200,
+      "progressBarMinWidth": 40,
+      "progressBarWidthPercent": 30,
+      "showGDevelopSplash": false,
+      "showProgressBar": true
+    },
+    "watermark": {
+      "placement": "bottom-left",
+      "showWatermark": true
+    },
+    "authorIds": [
+      "t925bBwMJqPaEDNtlE56rW9SeT33"
+    ],
+    "authorUsernames": [
+      "Yourself (no username)"
+    ],
+    "categories": [],
+    "playableDevices": [],
+    "extensionProperties": [],
+    "platforms": [
+      {
+        "name": "GDevelop JS platform"
+      }
+    ],
+    "currentPlatform": "GDevelop JS platform"
+  },
+  "resources": {
+    "resources": [
+      {
+        "file": "assets/1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TitleTheme_PhoneHome.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "TitleTheme_PhoneHome.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/title.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "title.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/title.svg",
+        "kind": "image",
+        "metadata": "",
+        "name": "title.svg",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mathventure.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mathventure.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/frontal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "frontal.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/enter-the-gungeon-small.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "enter-the-gungeon-small.ttf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/math.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "math.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Menu.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Menu.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ok.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ok.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/stop.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "stop.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/good-6081.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "good-6081.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/good.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "good.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite3",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/whoosh.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "whoosh.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite4",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/pestaña.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "pestaña.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/pestaña222.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "pestaña222.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/pestaña222333323.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "pestaña222333323.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/espaldas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "espaldas.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/espaldas222.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "espaldas222.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Phine.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Phine.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/n1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "n1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/n3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "n3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/n4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "n4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/c4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "c4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/c3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "c3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/n2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "n2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cc3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cc3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cc1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cc1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cc4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cc4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cs1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cs1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cs2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cs2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cs3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cs3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cs4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cs4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cd1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cd1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cd2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cd2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cd3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cd3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cd4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "cd4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Switch.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "Switch.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite2",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/player1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "player1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/player2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "player2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/pelea.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "pelea.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/escenario.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "escenario.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/fondoBATALLA.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "fondoBATALLA.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/NewSprite5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "NewSprite5",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/fondo1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "fondo1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/pasto1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "pasto1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/pasto2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "pasto2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mensaje1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mensaje1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mensaje2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mensaje2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mensaje3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mensaje3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/preguntas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "preguntas.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/delfin1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "delfin1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/delfin2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "delfin2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/delfin3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "delfin3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/delfin4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "delfin4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Point.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Point.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Particles/PixiJS/e75f02ffb5796a124fe04ea8594f63e031a42cfe6d46e697d8f05bdbb0673b7e_Point.png",
+          "name": "Point.png"
+        }
+      },
+      {
+        "file": "assets/KleptoLindaTitles.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "KleptoLindaTitles.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/klepto.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "klepto.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boton.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "boton.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/boton0.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "boton0.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/chococake.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chococake.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/choco2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "choco2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/preguntas22.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "preguntas22.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/animacion.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "animacion.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/nuevonuevo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "nuevonuevo.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/d1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "d1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/d2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "d2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/d3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "d3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/d4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "d4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e5.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e6.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e7.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e8.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e9.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e9.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e10.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e11.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e11.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e12.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e12.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e13.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e13.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e14.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e14.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e15.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e15.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e16.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e16.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e17.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e17.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e18.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e18.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e19.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e19.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e20.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e20.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e21.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e21.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e22.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e22.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e23.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e23.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e24.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e24.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e25.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e25.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e26.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e26.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e27.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e27.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e28.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e28.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e29.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e29.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e30.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e30.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e31.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e31.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e32.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e32.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e33.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e33.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e34.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e34.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e35.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e35.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e36.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e36.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e37.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e37.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e38.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e38.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e39.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e39.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e40.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e40.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e41.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e41.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e42.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e42.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e43.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e43.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e44.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e44.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e45.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e45.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e46.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e46.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e47.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e47.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e48.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e48.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e49.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e49.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/e50.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e50.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/shine-7-268909.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "shine-7-268909.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/7.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "7.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/name1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "name1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/name2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "name2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/snip.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "snip.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/marco1111.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "marco1111.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/megacuadro.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "megacuadro.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/bien.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "bien.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mal.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/barra2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "barra2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/barra3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "barra3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/barra4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "barra4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFIN5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFIN1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFIN6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFIN2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFIN7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFIN3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFIN8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFIN4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFINATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFINATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFINATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFINATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFINATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFINATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/DELFINATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "DELFINATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño1.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño2.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño3.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño4.png.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/p1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "p1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/p2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "p2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/p3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "p3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/p4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "p4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/laser.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "laser.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño2.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño2",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño3.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño3",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño4.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño4",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño5.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño5",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño6.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño6",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/daño7.png",
+        "kind": "image",
+        "metadata": "{\"extension\":\".png\"}",
+        "name": "daño7",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/winner.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "winner.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/game over.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "game over.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/PitcherPerfectTheme.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "PitcherPerfectTheme.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MUYBIEN.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MUYBIEN.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/22MUYBIEN.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "22MUYBIEN.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGRE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGRE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGRE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGRE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGRE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGRE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGRE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGRE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGREATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGREATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGREATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGREATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGREATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGREATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/TIGREATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "TIGREATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEON1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEON1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEON2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEON2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEON3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEON3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEON4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEON4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEONATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEONATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEONATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEONATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEONATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEONATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/LEONATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "LEONATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/armadillo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "armadillo.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/megadelfin.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "megadelfin.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCEATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCEATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCEATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCEATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCEATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCEATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ALCEATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ALCEATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLO1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLO1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLO2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLO2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLO3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLO3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLO4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLO4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLOATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLOATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLOATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLOATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLOATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLOATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ARMADILLOATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ARMADILLOATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHO1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHO1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHO2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHO2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHO3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHO3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHO4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHO4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHOATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHOATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHOATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHOATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHOATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHOATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/BICHOATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "BICHOATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLO1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLO1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLO2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLO2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLO3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLO3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLO4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLO4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLOATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLOATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLOATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLOATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLOATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLOATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SUPERARMADILLOATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SUPERARMADILLOATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTEATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTEATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTEATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTEATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTEATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTEATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/SERPIENTEATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "SERPIENTEATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLO1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLO1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLO2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLO2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLO3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLO3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLO4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLO4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLOATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLOATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLOATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLOATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLOATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLOATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGAARMADILLOATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGAARMADILLOATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFIN1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFIN1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFIN2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFIN2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFIN3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFIN3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFIN4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFIN4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFINATAQUE1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFINATAQUE1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFINATAQUE2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFINATAQUE2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFINATAQUE3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFINATAQUE3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MEGADELFINATAQUE4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "MEGADELFINATAQUE4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/next1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "next1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/next2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "next2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/next3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "next3.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/next4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "next4.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/rocks.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "rocks.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_00.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_00.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_01.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_02.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_03.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_03.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_04.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_04.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_05.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_06.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_06.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_07.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_07.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_08.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_08.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_09.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_09.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_10.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_11.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_11.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_12.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_12.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_13.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_13.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_14.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_14.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_15.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_15.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_16.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_16.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_17.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_17.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_18.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_18.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_19.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_19.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_20.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_20.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_21.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_21.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_22.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_22.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_23.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_23.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_24.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_24.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_25.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_25.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_26.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_26.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_27.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_27.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_28.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_28.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_29.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_29.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_30.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_30.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_31.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_31.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_32.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_32.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_33.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_33.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_34.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_34.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_35.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_35.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_36.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_36.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_37.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_37.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_38.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_38.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_39.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_39.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_40.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_40.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sprite_41.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "sprite_41.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/CHAMPION.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "CHAMPION.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/camera.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "camera.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ene1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ene1.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/ene2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "ene2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/send.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "send.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/titulonuevonuevo2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "titulonuevonuevo2.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/mathventure22213.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "mathventure22213.png",
+        "smoothed": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/IconoGENIAL.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "IconoGENIAL.png",
+        "smoothed": false,
+        "userAdded": false
+      }
+    ],
+    "resourceFolders": []
+  },
+  "objects": [],
+  "objectsFolderStructure": {
+    "folderName": "__ROOT"
+  },
+  "objectsGroups": [],
+  "variables": [
+    {
+      "name": "Animar",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "WHoy",
+      "type": "string",
+      "value": "0"
+    },
+    {
+      "name": "AnimacionAtaque",
+      "type": "string",
+      "value": "0"
+    },
+    {
+      "name": "NuevoSonido",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "P1",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "P2",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "P3",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "P4",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "P5",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "PreguntaActual",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "PreguntaHoy",
+      "type": "string",
+      "value": "0"
+    },
+    {
+      "name": "Opcion1Hoy",
+      "type": "string",
+      "value": "0"
+    },
+    {
+      "name": "Opcion2Hoy",
+      "type": "string",
+      "value": "0"
+    },
+    {
+      "name": "Opcion3Hoy",
+      "type": "string",
+      "value": "0"
+    },
+    {
+      "name": "Opcion4Hoy",
+      "type": "string",
+      "value": "0"
+    },
+    {
+      "name": "SePuedeResponder",
+      "type": "boolean",
+      "value": true
+    },
+    {
+      "name": "NivelActual",
+      "type": "number",
+      "value": 1
+    },
+    {
+      "name": "VidasYo",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "VidasEnemigo",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "DañoP",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "DañoE",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "BloqueoNivel",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "TerminoNivel",
+      "type": "boolean",
+      "value": false
+    },
+    {
+      "name": "restaX",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "restaY",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "MoverEnemigo",
+      "type": "boolean",
+      "value": false
+    }
+  ],
+  "layouts": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/menu"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/selector"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/layouts/batalla"
+    }
+  ],
+  "externalEvents": [],
+  "eventsFunctionsExtensions": [
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/repeateveryxseconds"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/smoothcamera"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/flashtransitionpainter"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/buttonstates"
+    }
+  ],
+  "externalLayouts": [],
+  "externalSourceFiles": []
+}

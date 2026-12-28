@@ -38,7 +38,7 @@ Cada partida presenta preguntas seleccionadas de forma aleatoria, asegurando que
 
 * **GDevelop** – Motor de desarrollo de videojuegos
 * Diseño orientado a aprendizaje lúdico
-* Exportación actual: **Windows Desktop**
+* Exportación actual: **Web (HTML5)**
 
 El proyecto puede adaptarse fácilmente a otras plataformas compatibles con GDevelop.
 
@@ -46,9 +46,18 @@ El proyecto puede adaptarse fácilmente a otras plataformas compatibles con GDev
 
 ## 🚀 Instalación y ejecución
 
-1. Descarga o clona este repositorio
-2. Abre el proyecto con **GDevelop**
-3. Ejecuta el juego desde el editor o exporta a tu plataforma preferida
+1. Descarga o clona este repositorio completo
+2. En **GDevelop 5** elige *Abrir un proyecto → Tu computadora* y selecciona `project/game.json`
+3. Pulsa *Vista previa* para jugarlo desde el editor
+
+| Carpeta | Contenido |
+| --- | --- |
+| `project/` | Proyecto editable de GDevelop: `game.json`, escenas (`layouts/`), extensiones y todos los recursos en `assets/` |
+| `web/` | Juego exportado a HTML5; es lo que se publica en GitHub Pages con cada cambio en `main` |
+
+> No muevas `game.json` fuera de `project/`: las imágenes y sonidos se cargan con rutas relativas (`assets/...`).
+> Si guardas el proyecto en la nube de GDevelop, las rutas pasan a ser enlaces privados; para subirlo aquí usa
+> *Guardar como → Tu computadora*, que descarga los recursos.
 
 ---
 
